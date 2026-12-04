@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-04T16:52:48.572617+00:00",
+  "fetchedAt": "2026-12-04T23:48:22.810996+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
       "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
@@ -76,13 +83,6 @@
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
       "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
       "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
