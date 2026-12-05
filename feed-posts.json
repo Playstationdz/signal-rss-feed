@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-05T17:03:29.738841+00:00",
+  "fetchedAt": "2026-12-05T23:07:25.670874+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
@@ -76,13 +83,6 @@
       "title": "China seeks to regulate relationships between humans and robots",
       "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
       "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
