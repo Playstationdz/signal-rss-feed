@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-05T23:07:25.670874+00:00",
+  "fetchedAt": "2026-12-06T07:15:51.327544+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
@@ -76,13 +83,6 @@
       "title": "Why people see totally different social media comments",
       "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
       "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
