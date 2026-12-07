@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-06T23:13:52.658185+00:00",
+  "fetchedAt": "2026-12-07T07:49:57.725606+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Hits, misses and hidden gems - the games that made 2026",
       "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
@@ -76,13 +83,6 @@
       "title": "Bitcoin hits two-year low over AI encryption fears",
       "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
       "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Why people see totally different social media comments",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
