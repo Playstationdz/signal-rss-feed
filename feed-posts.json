@@ -1,11 +1,46 @@
 {
-  "fetchedAt": "2026-12-10T09:24:10.904592+00:00",
+  "fetchedAt": "2026-12-11T03:16:53.765932+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
     {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     },
@@ -13,6 +48,13 @@
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     },
@@ -41,48 +83,6 @@
       "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
       "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
       "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
