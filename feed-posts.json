@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-13T17:24:17.011115+00:00",
+  "fetchedAt": "2026-12-14T07:41:08.769309+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Should India's bank customers be worried about their money?",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -69,20 +83,6 @@
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
