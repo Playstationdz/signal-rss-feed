@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-17T09:36:54.377194+00:00",
+  "fetchedAt": "2026-12-17T16:26:56.297131+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "England's esports team crowned champions of Europe",
+      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
@@ -62,27 +83,6 @@
       "title": "Watch: Trying out South Korea's free official AI chatbot",
       "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
       "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
