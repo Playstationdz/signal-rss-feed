@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-17T16:26:56.297131+00:00",
+  "fetchedAt": "2026-12-17T21:06:36.254520+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
@@ -76,13 +83,6 @@
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
       "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
