@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-18T13:44:55.646567+00:00",
+  "fetchedAt": "2026-12-18T18:46:25.795535+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
     {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     },
@@ -13,6 +13,13 @@
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     },
@@ -76,13 +83,6 @@
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
