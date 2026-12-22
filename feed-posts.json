@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-22T08:43:51.245767+00:00",
+  "fetchedAt": "2026-12-22T16:38:08.711509+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
@@ -69,20 +83,6 @@
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
       "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
