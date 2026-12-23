@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-22T21:52:12.993933+00:00",
+  "fetchedAt": "2026-12-23T02:08:08.927261+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
@@ -76,13 +83,6 @@
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
