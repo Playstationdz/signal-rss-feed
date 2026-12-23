@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-23T09:47:50.997637+00:00",
+  "fetchedAt": "2026-12-23T17:10:39.202237+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Why TV prices are beating inflation",
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
@@ -69,20 +83,6 @@
       "title": "007 will return - James Bond game sequel revealed to be in the works",
       "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
       "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
