@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T00:54:26.930738+00:00",
+  "fetchedAt": "2026-12-28T07:57:20.452316+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
@@ -76,13 +83,6 @@
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
