@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-27T20:33:15.704787+00:00",
+  "fetchedAt": "2026-12-28T00:54:26.930738+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
@@ -76,13 +83,6 @@
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
