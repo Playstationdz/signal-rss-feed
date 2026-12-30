@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-30T07:48:42.677193+00:00",
+  "fetchedAt": "2026-12-30T15:58:08.602829+00:00",
   "source": "https://feeds.bbci.co.uk/news/technology/rss.xml",
   "posts": [
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "",
+      "source": "BBC Technology"
+    },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -76,13 +83,6 @@
       "title": "Why TV prices are beating inflation",
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
       "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "",
       "source": "BBC Technology"
     }
